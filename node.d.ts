@@ -1904,7 +1904,7 @@ declare namespace $ {
         static unwatched<Result>(side_effect: () => Result, affected_dir: string): Result;
         reset(): void;
         modified(): Date | null;
-        version(): string;
+        version(reset?: null): string;
         protected info(path: string): null | $mol_file_stat;
         protected ensure(): void;
         protected drop(): void;
@@ -1928,7 +1928,7 @@ declare namespace $ {
             readonly ctime: Date;
         };
         clone(to: string): this | null;
-        watcher(): {
+        watcher(): null | {
             destructor(): void;
         };
         exists(next?: boolean): boolean;
@@ -1964,7 +1964,7 @@ declare namespace $ {
     function $mol_file_node_buffer_normalize(buf: Buffer<ArrayBuffer>): Uint8Array<ArrayBuffer>;
     class $mol_file_node extends $mol_file {
         static relative<This extends typeof $mol_file>(this: This, path: string): InstanceType<This>;
-        watcher(reset?: null): {
+        watcher(reset?: null): null | {
             destructor(): void;
         };
         protected info(path: string): $mol_file_stat | null;
