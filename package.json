@@ -1,6 +1,6 @@
 {
   "name": "hyoo_map",
-  "version": "0.0.1",
+  "version": "0.0.20261221162609",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_map",
     "$hyoo",
@@ -237,9 +241,5 @@
     "$mol_dom_parse",
     "$mol_offline_install",
     "$mol_offline"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
