@@ -1,6 +1,6 @@
 {
   "name": "hyoo_map",
-  "version": "0.0.20261225142433",
+  "version": "0.0.20261226135249",
   "exports": {
     "node": {
       "import": "./node.mjs",
